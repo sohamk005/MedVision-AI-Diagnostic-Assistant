@@ -1,0 +1,34 @@
+.venv/
+env/
+venv/
+.env
+
+Python Bytecode
+
+pycache/
+*.py[cod]
+*$py.class
+
+IDE/Editor Config
+
+.vscode/
+.idea/
+.DS_Store
+
+Frontend Dependencies & Builds
+
+node_modules/
+dist/
+build/
+.vite/
+
+Logs & Debug
+
+.log
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+
+Model Files (Optional: keep these ignored if too large)
+*.pth
+*.pt
